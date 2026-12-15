@@ -11,7 +11,7 @@ TumorCare is a responsive, accessible, multi-page educational website developed 
 ## Project Links
 
 - **GitHub Repository:** `https://github.com/yashfaa010-lgtm/Tumor-care-Educatioal-website`
-- **Live Deployment (Demo):** `[Insert Live Demo URL here — e.g., https://username.github.io/TumorCare/]`
+- **Live Deployment (Demo):** `https://tumorcare.vercel.app`
 
 ---
 
