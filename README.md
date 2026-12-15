@@ -10,7 +10,7 @@ TumorCare is a responsive, accessible, multi-page educational website developed 
 
 ## Project Links
 
-- **GitHub Repository:** `[Insert GitHub Repository URL here — e.g., https://github.com/username/TumorCare]`
+- **GitHub Repository:** `https://github.com/yashfaa010-lgtm/Tumor-care-Educatioal-website`
 - **Live Deployment (Demo):** `[Insert Live Demo URL here — e.g., https://username.github.io/TumorCare/]`
 
 ---
@@ -82,7 +82,7 @@ TumorCare/
 
 1. Clone the repository:
    ```bash
-   git clone [Insert GitHub Repository URL here]
+   git clone https://github.com/yashfaa010-lgtm/Tumor-care-Educatioal-website
    cd TumorCare
    ```
 2. Open the `TumorCare` folder in **Visual Studio Code**.
